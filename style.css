@@ -102,7 +102,7 @@ footer {
 
 /* Kaart */
 .section-card {
-    min-height: 250px;
+    min-height: 180px;
     padding: 25px;
     margin-bottom: 0;
 
@@ -152,7 +152,8 @@ footer {
     transform: translateY(-5px);
     box-shadow: 0 10px 25px rgba(0,0,0,0.15);
 
-    background-size: 55% 105%;
+    background-size: cover;
+background-position: right center;
 }
 
 /* Achtergrondafbeeldingen */
