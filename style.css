@@ -144,17 +144,17 @@ footer {
     box-shadow: 0 10px 25px rgba(0,0,0,0.15);
 }
 .card-career {
-    background-image: url("images/carriere card.jpg");
+    background-image: url("carriere card.jpeg");
 }
 
 .card-hobby {
-    background-image: url("images/hobby card.jpg");
+    background-image: url("hobby card.jpeg");
 }
 
 .card-wedding {
-    background-image: url("images/bruiloft card.jpg");
+    background-image: url("bruiloft card.jpeg");
 }
 
 .card-contact {
-    background-image: url("images/contact card.jpg");
+    background-image: url("contact card.jpg");
 }
