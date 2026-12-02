@@ -21,7 +21,7 @@ header h1 {
     font-size: 2.5em;
 }
 
-/* Menu */
+/* Navigatie */
 nav {
     margin-top: 15px;
 }
@@ -59,7 +59,7 @@ h2 {
 
 h3 {
     color: #0057b8;
-    margin-top: 30px;
+    margin-top: 0;
 }
 
 /* Scheidingslijn */
@@ -70,22 +70,22 @@ hr {
     margin: 40px 0;
 }
 
-/* Infoblokken */
-.section-card {
-    background: #f8fbff;
-    border-left: 5px solid #0057b8;
-    padding: 20px;
-    margin-bottom: 20px;
-    border-radius: 10px;
-}
-
 /* Footer */
 footer {
     text-align: center;
     padding: 30px;
     color: #666;
 }
-/* Klikbare kaarten */
+
+/* Grid voor kaarten */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+/* Link van de kaart */
 .card-link {
     display: block;
     text-decoration: none;
@@ -100,61 +100,88 @@ footer {
     color: #333;
 }
 
-.card-link h3 {
-    color: #003366;
-}
-
+/* Kaart */
 .section-card {
     min-height: 180px;
     padding: 25px;
+    margin-bottom: 0;
+
+    border-left: 5px solid #0057b8;
     border-radius: 16px;
-    transition: all 0.3s ease;
-    cursor: pointer;
 
     background-size: cover;
-    background-position: center;
+    background-position: center center;
+    background-repeat: no-repeat;
+
     position: relative;
     overflow: hidden;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
 }
 
+/* Overlay voor tekstleesbaarheid */
 .section-card::before {
     content: "";
     position: absolute;
     inset: 0;
 
-    background:
-        linear-gradient(
-            90deg,
-            rgba(248,251,255,1) 0%,
-            rgba(248,251,255,1) 45%,
-            rgba(248,251,255,0.85) 60%,
-            rgba(248,251,255,0.4) 75%,
-            rgba(248,251,255,0.05) 100%
-        );
+    background: linear-gradient(
+        90deg,
+        rgba(248,251,255,1) 0%,
+        rgba(248,251,255,1) 35%,
+        rgba(248,251,255,0.90) 55%,
+        rgba(248,251,255,0.40) 75%,
+        rgba(248,251,255,0.00) 100%
+    );
 }
 
+/* Tekst boven overlay */
 .section-card h3,
 .section-card p {
     position: relative;
     z-index: 2;
 }
 
+.section-card h3 {
+    color: #003366;
+}
+
+/* Hover-effect */
 .section-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 10px 25px rgba(0,0,0,0.15);
 }
+
+/* Achtergrondafbeeldingen */
 .card-career {
-    background-image: url("carriere card.jpeg");
+    background-image: url("images/carriere-card.jpg");
 }
 
 .card-hobby {
-    background-image: url("hobby card.jpeg");
+    background-image: url("images/hobby-card.jpg");
 }
 
 .card-wedding {
-    background-image: url("bruiloft card.jpeg");
+    background-image: url("images/bruiloft-card.jpg");
 }
 
 .card-contact {
-    background-image: url("contact card.jpg");
+    background-image: url("images/contact-card.jpg");
+}
+
+/* Mobiele optimalisatie */
+@media (max-width: 768px) {
+    main {
+        margin: 20px;
+        padding: 25px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 2em;
+    }
 }
