@@ -87,93 +87,123 @@ footer {
 
 /* Link van de kaart */
 .card-link {
-    display: block;
     text-decoration: none;
-    color: #333;
-}
-
-.card-link:visited {
-    color: #333;
-}
-
-.card-link:hover {
-    color: #333;
+    color: inherit;
 }
 
 /* Kaart */
 .section-card {
-    min-height: 180px;
-    padding: 25px;
-    margin-bottom: 0;
+    display: flex;
+    height: 160px;
+    background: #f8fbff;
 
     border-left: 5px solid #0057b8;
     border-radius: 16px;
 
-    background-size: 50% 100%;
-    background-position: right center;
-    background-repeat: no-repeat;
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.section-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* Tekstdeel */
+.card-content {
+    flex: 0 0 60%;
+
+    padding: 24px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background: #f8fbff;
+
+    z-index: 2;
+}
+
+.card-content h3 {
+    margin: 0 0 10px 0;
+    color: #003366;
+}
+
+.card-content p {
+    margin: 0;
+    color: #333;
+}
+
+/* Fotogedeelte */
+.card-image {
+    flex: 0 0 40%;
 
     position: relative;
     overflow: hidden;
-    cursor: pointer;
-
-    transition: all 0.3s ease;
 }
 
-/* Overlay voor tekstleesbaarheid */
-.section-card::before {
+/* De foto zelf */
+.card-image::after {
     content: "";
+
     position: absolute;
     inset: 0;
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    transform: scale(1);
+
+    transition: transform 1s ease;
+}
+
+/* Fade van tekst naar foto */
+.card-image::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    z-index: 2;
 
     background: linear-gradient(
         90deg,
         #f8fbff 0%,
-        #f8fbff 50%,
-        rgba(248,251,255,0.95) 60%,
-        rgba(248,251,255,0.5) 70%,
-        rgba(248,251,255,0) 80%
+        rgba(248,251,255,0.95) 12%,
+        rgba(248,251,255,0.60) 22%,
+        rgba(248,251,255,0) 35%
     );
 }
 
-/* Tekst boven overlay */
-.section-card h3,
-.section-card p {
-    position: relative;
-    z-index: 2;
+/* Rustig inzoomen */
+.section-card:hover .card-image::after {
+    transform: scale(1.08);
 }
 
-.section-card h3 {
-    color: #003366;
-}
+/* Achtergrondfoto's */
 
-/* Hover-effect */
-.section-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-
-   background-size: 115%;
-}
-
-/* Achtergrondafbeeldingen */
-.card-career {
-    background-position: right center;
+.career-image::after {
     background-image: url("images/carriere-card.jpg");
+    background-position: center center;
 }
 
-.card-hobby {
-    background-position: right center;
+.hobby-image::after {
     background-image: url("images/hobby-card.jpg");
+    background-position: center center;
 }
 
-.card-wedding {
-    background-position: right center;
+.wedding-image::after {
     background-image: url("images/bruiloft-card.jpg");
+    background-position: center center;
 }
 
-.card-contact {
-    background-position: right center;
+.contact-image::after {
     background-image: url("images/contact-card.jpg");
+    background-position: center center;
 }
 
 /* Mobiele optimalisatie */
