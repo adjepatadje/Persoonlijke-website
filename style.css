@@ -68,12 +68,12 @@ main {
 
 .hero {
     display: flex;
-    gap: 40px;
+    flex-direction: row;
     align-items: flex-start;
-    flex-wrap: wrap;
+    gap: 40px;
 
     margin-bottom: 50px;
-    padding: 25px;
+    padding: 30px;
 
     background: #f8fbff;
     border-radius: 20px;
@@ -83,12 +83,13 @@ main {
 }
 
 .hero-image {
-    flex: 0 0 340px;
+    width: 320px;
+    flex-shrink: 0;
 }
 
 .hero-image img {
     width: 100%;
-    height: 340px;
+    height: 320px;
 
     object-fit: cover;
     object-position: 50% 20%;
@@ -100,13 +101,12 @@ main {
 
 .hero-content {
     flex: 1;
-    min-width: 300px;
-    max-width: 700px;
+    text-align: left;
 }
 
 .hero-content h1 {
-    margin: 0 0 10px 0;
-margin-bottom: 15px;
+    margin: 0 0 15px 0;
+
     color: #003366;
 
     font-size: 3.5rem;
@@ -114,11 +114,10 @@ margin-bottom: 15px;
 }
 
 .hero-subtitle {
-    margin-bottom: 25px;
+    margin-bottom: 30px;
 
     color: #0057b8;
-
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     font-weight: 600;
 }
 
@@ -126,7 +125,7 @@ margin-bottom: 15px;
     margin-bottom: 20px;
 
     color: #333;
-    line-height: 1.8;
+    line-height: 1.9;
 }
 
 .hero-tags {
@@ -134,7 +133,7 @@ margin-bottom: 15px;
     flex-wrap: wrap;
     gap: 10px;
 
-    margin-top: 25px;
+    margin-top: 30px;
 }
 
 .hero-tags span {
@@ -314,41 +313,35 @@ footer {
     background-position: center center;
 }
 
-/* Mobiele optimalisatie */
+/* Mobiel */
+
 @media (max-width: 768px) {
-    main {
-        margin: 20px;
-        padding: 25px;
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
     }
 
-    .cards {
-        grid-template-columns: 1fr;
+    .hero-image {
+        width: 220px;
+        margin: 0 auto;
     }
 
-    header h1 {
-        font-size: 2em;
+    .hero-image img {
+        width: 220px;
+        height: 220px;
     }
-}
 
-.hero {
-    flex-direction: column;
-    text-align: center;
-}
+    .hero-content {
+        text-align: center;
+    }
 
-.hero-image {
-    flex: none;
-}
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
 
-.hero-image img {
-    width: 220px;
-    height: 220px;
-    margin: 0 auto;
-}
+    .hero-tags {
+        justify-content: center;
+    }
 
-.hero-content h1 {
-    font-size: 2.2rem;
-}
-
-.hero-tags {
-    justify-content: center;
 }
