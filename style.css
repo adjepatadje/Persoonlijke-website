@@ -157,17 +157,17 @@ footer {
 
 /* Achtergrondafbeeldingen */
 .card-career {
-    background-position: center center;
+    background-position: right center;
     background-image: url("images/carriere-card.jpg");
 }
 
 .card-hobby {
-    background-position: center center;
+    background-position: right center;
     background-image: url("images/hobby-card.jpg");
 }
 
 .card-wedding {
-    background-position: center center;
+    background-position: right center;
     background-image: url("images/bruiloft-card.jpg");
 }
 
