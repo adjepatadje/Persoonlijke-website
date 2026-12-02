@@ -170,15 +170,15 @@ footer {
 
     z-index: 2;
 
-   background: linear-gradient(
-    90deg,
-    #f8fbff 0%,
-    rgba(248,251,255,0.95) 12%,
-    rgba(248,251,255,0.80) 25%,
-    rgba(248,251,255,0.45) 45%,
-    rgba(248,251,255,0.15) 60%,
-    rgba(248,251,255,0) 75%
-);
+    background: linear-gradient(
+        90deg,
+        #f8fbff 0%,
+        rgba(248,251,255,0.95) 2%,
+        rgba(248,251,255,0.75) 12%,
+        rgba(248,251,255,0.35) 22%,
+        rgba(248,251,255,0.10) 32%,
+        rgba(248,251,255,0.00) 42%
+    );
 }
 
 /* Rustig inzoomen */
