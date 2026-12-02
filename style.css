@@ -85,3 +85,29 @@ footer {
     padding: 30px;
     color: #666;
 }
+/* Klikbare kaarten */
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.section-card {
+    background: #f8fbff;
+    border-left: 5px solid #0057b8;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.section-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    border-left-color: #0078ff;
+}
+
+.section-card h3 {
+    margin-top: 0;
+}
