@@ -87,27 +87,74 @@ footer {
 }
 /* Klikbare kaarten */
 .card-link {
-    text-decoration: none;
-    color: inherit;
     display: block;
+    text-decoration: none;
+    color: #333;
+}
+
+.card-link:visited {
+    color: #333;
+}
+
+.card-link:hover {
+    color: #333;
+}
+
+.card-link h3 {
+    color: #003366;
 }
 
 .section-card {
-    background: #f8fbff;
-    border-left: 5px solid #0057b8;
-    padding: 20px;
-    margin-bottom: 20px;
-    border-radius: 12px;
+    min-height: 180px;
+    padding: 25px;
+    border-radius: 16px;
     transition: all 0.3s ease;
     cursor: pointer;
+
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.section-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(248,251,255,1) 0%,
+            rgba(248,251,255,1) 45%,
+            rgba(248,251,255,0.85) 60%,
+            rgba(248,251,255,0.4) 75%,
+            rgba(248,251,255,0.05) 100%
+        );
+}
+
+.section-card h3,
+.section-card p {
+    position: relative;
+    z-index: 2;
 }
 
 .section-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
-    border-left-color: #0078ff;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.card-career {
+    background-image: url("images/carriere card.jpg");
 }
 
-.section-card h3 {
-    margin-top: 0;
+.card-hobby {
+    background-image: url("images/hobby card.jpg");
+}
+
+.card-wedding {
+    background-image: url("images/bruiloft card.jpg");
+}
+
+.card-contact {
+    background-image: url("images/contact card.jpg");
 }
