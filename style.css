@@ -129,10 +129,10 @@ footer {
     background: linear-gradient(
         90deg,
         #f8fbff 0%,
-        #f8fbff 45%,
-        rgba(248,251,255,0.95) 55%,
-        rgba(248,251,255,0.50) 65%,
-        rgba(248,251,255,0.00) 75%
+        #f8fbff 50%,
+        rgba(248,251,255,0.95) 60%,
+        rgba(248,251,255,0.5) 70%,
+        rgba(248,251,255,0) 80%
     );
 }
 
@@ -152,24 +152,27 @@ footer {
     transform: translateY(-5px);
     box-shadow: 0 10px 25px rgba(0,0,0,0.15);
 
-    background-size: cover;
-background-position: right center;
+   background-size: 115%;
 }
 
 /* Achtergrondafbeeldingen */
 .card-career {
+    background-position: center center;
     background-image: url("images/carriere-card.jpg");
 }
 
 .card-hobby {
+    background-position: center center;
     background-image: url("images/hobby-card.jpg");
 }
 
 .card-wedding {
+    background-position: center center;
     background-image: url("images/bruiloft-card.jpg");
 }
 
 .card-contact {
+    background-position: right center;
     background-image: url("images/contact-card.jpg");
 }
 
