@@ -186,3 +186,115 @@ footer { text-align: center; padding: 30px; color: var(--site-muted); }
   html { scroll-behavior: auto; }
   .section-card, .card-image::after, header nav a, .hero-tags span { transition: none; }
 }
+
+/* =========================================================
+   Homepage verfijning: dezelfde tickettaal als de bruiloft.
+   Gebruikt de bestaande HTML-klassen; geen HTML-wijziging nodig.
+   ========================================================= */
+body:not(.bruiloft-page) main:has(.hero) {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  width: min(calc(100% - 36px), 1120px);
+}
+body:not(.bruiloft-page) .hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(115deg,#e8dac8 0%,#d3bda4 100%);
+  border: 0;
+  border-top: 7px solid var(--site-dark);
+  border-bottom: 7px solid var(--site-dark);
+  border-radius: 14px;
+  padding: clamp(28px,5vw,60px);
+  box-shadow: 0 14px 34px rgba(48,40,31,.12);
+}
+body:not(.bruiloft-page) .hero::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  bottom: 18px;
+  left: 18px;
+  right: 18px;
+  border: 1px solid rgba(255,253,249,.6);
+  border-radius: 5px;
+  pointer-events: none;
+}
+body:not(.bruiloft-page) .hero-title {
+  position: relative;
+  margin-bottom: 38px;
+  font-size: clamp(2.5rem,5.8vw,4.2rem);
+  text-transform: uppercase;
+  letter-spacing: .015em;
+}
+body:not(.bruiloft-page) .hero-title::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 3px;
+  background: var(--site-dark);
+  margin: 18px auto 0;
+}
+body:not(.bruiloft-page) .hero-body { position: relative; align-items: center; gap: clamp(22px,4vw,48px); }
+body:not(.bruiloft-page) .hero-image img {
+  border: 7px solid var(--site-paper);
+  box-shadow: 0 12px 28px rgba(36,30,25,.16);
+  border-radius: 8px;
+}
+body:not(.bruiloft-page) .hero-subtitle {
+  color: var(--site-dark);
+  font-family: Georgia,"Times New Roman",serif;
+  font-size: clamp(1.2rem,2.5vw,1.65rem);
+  line-height: 1.35;
+}
+body:not(.bruiloft-page) .hero-intro { color: #302e2a; }
+body:not(.bruiloft-page) .hero-tags { justify-content: flex-start; }
+body:not(.bruiloft-page) .hero-tags span {
+  background: rgba(255,253,249,.8);
+  border-color: #bda78e;
+  text-transform: uppercase;
+  font-weight: 650;
+  letter-spacing: .055em;
+}
+body:not(.bruiloft-page) .cards { gap: 24px; margin-top: 34px; }
+body:not(.bruiloft-page) .section-card {
+  height: 205px;
+  background: var(--site-paper);
+  border: 1px solid var(--site-border);
+  border-top: 5px solid var(--site-dark);
+  border-left: 0;
+  border-radius: 9px;
+  box-shadow: 0 8px 22px rgba(47,40,33,.07);
+}
+body:not(.bruiloft-page) .card-content { background: var(--site-paper); padding: clamp(17px,2.5vw,28px); }
+body:not(.bruiloft-page) .card-content h3 {
+  font-size: clamp(1.15rem,2vw,1.5rem);
+  line-height: 1.2;
+  margin-bottom: 13px;
+}
+body:not(.bruiloft-page) .card-content p { line-height: 1.55; }
+body:not(.bruiloft-page) .card-image::before {
+  background: linear-gradient(90deg,
+    #fffdf9 0%,rgba(255,253,249,.96) 5%,
+    rgba(255,253,249,.75) 18%,rgba(255,253,249,.32) 34%,
+    rgba(255,253,249,0) 56%);
+}
+body:not(.bruiloft-page) .section-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 30px rgba(47,40,33,.14);
+}
+body:not(.bruiloft-page) .card-link:focus-visible { outline-offset: 6px; }
+@media(max-width:800px) {
+  body:not(.bruiloft-page) .hero-tags { justify-content: center; }
+  body:not(.bruiloft-page) .hero-body { align-items: center; }
+}
+@media(max-width:480px) {
+  body:not(.bruiloft-page) .hero { padding: 30px 22px; }
+  body:not(.bruiloft-page) .hero::before { inset: 10px; }
+  body:not(.bruiloft-page) .section-card { height: 175px; }
+  body:not(.bruiloft-page) .card-content { padding: 14px; }
+  body:not(.bruiloft-page) .card-content h3 { font-size: 1.1rem; }
+}
+@media(prefers-reduced-motion:reduce) {
+  body:not(.bruiloft-page) .section-card { transition: none; }
+}
