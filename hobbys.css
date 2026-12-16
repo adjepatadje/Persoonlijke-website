@@ -1,0 +1,27 @@
+/* Eigen indeling voor hobby's, met dezelfde kleuren als style.css en bruiloft.css. */
+.hobbies-page { --h-paper:#f8f5ef; --h-card:#fffdf9; --h-kraft:#d0b99f; --h-dark:#2e3031; --h-border:#ded0bf; }
+.hobbies-page .hobbies-main { width:100%; max-width:none; margin:0; padding:0; background:transparent; border:0; border-radius:0; box-shadow:none; }
+.hobbies-page .hobbies-container { width:min(100% - 40px,1080px); margin-inline:auto; }
+.hobbies-page .hobbies-intro { padding:75px 20px 62px; text-align:center; background:linear-gradient(135deg,#e9dccb,#cfb69b); border-bottom:6px solid var(--h-dark); }
+.hobbies-page .hobbies-intro .hobbies-container { max-width:760px; }
+.hobbies-page .hobbies-kicker,.hobbies-page .hobby-number { color:#705841; text-transform:uppercase; font-weight:800; letter-spacing:.16em; font-size:.76rem; }
+.hobbies-page .hobbies-intro h2 { font:900 clamp(2.7rem,7vw,4.6rem)/1.15 Georgia,serif; text-transform:uppercase; margin:12px 0 22px; color:var(--h-dark); }
+.hobbies-page .hobbies-intro p:last-child { font-size:1.1rem; line-height:1.85; }
+.hobbies-page .hobbies-nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; padding:20px; background:var(--h-dark); margin:0; }
+.hobbies-page .hobbies-nav a { color:#fff9f0; border:1px solid #c9b49d; text-decoration:none; text-transform:uppercase; letter-spacing:.05em; font-size:.78rem; font-weight:700; padding:9px 15px; }
+.hobbies-page .hobbies-nav a:hover { background:var(--h-kraft); color:var(--h-dark); }
+.hobbies-page .hobbies-sections { padding-block:35px 75px; }
+.hobbies-page .hobby-item { display:grid; grid-template-columns:1fr 1fr; gap:clamp(24px,5vw,65px); align-items:center; padding:52px 0; border-bottom:1px solid var(--h-border); scroll-margin-top:25px; }
+.hobbies-page .hobby-item:nth-child(even) .hobby-visual { order:-1; }
+.hobbies-page .hobby-copy h2 { font:800 clamp(1.9rem,3.5vw,2.7rem)/1.2 Georgia,serif; color:var(--h-dark); margin:12px 0 18px; border:0; padding:0; }
+.hobbies-page .hobby-copy p { margin:0; line-height:1.85; font-size:1.03rem; }
+.hobbies-page .hobby-visual { margin:0; padding:10px; background:var(--h-card); border:1px solid var(--h-border); border-radius:10px; box-shadow:0 9px 24px #30282014; }
+.hobbies-page .hobby-visual img { display:block; width:100%; height:290px; object-fit:cover; background:#e6d8c8; border-radius:5px; }
+.hobbies-page .hobby-visual figcaption { text-align:right; padding:7px 6px 1px; color:#776657; font-size:.8rem; letter-spacing:.05em; }
+@media(max-width:700px) { .hobbies-page .hobbies-intro { padding:50px 15px; } .hobbies-page .hobby-item { grid-template-columns:1fr; gap:22px; padding:38px 0; } .hobbies-page .hobby-item:nth-child(even) .hobby-visual { order:initial; } .hobbies-page .hobby-visual img { height:240px; } }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+
+/* Tijdelijke fotovakken; vervang later de div door een img. */
+.hobbies-page .hobby-image-placeholder { min-height:290px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; padding:24px; border:2px dashed #bda88f; border-radius:5px; background:#e9ddce; color:#5e5042; text-align:center; font-family:Georgia,serif; font-size:1.25rem; font-weight:700; }
+.hobbies-page .hobby-image-placeholder small { font:400 .85rem "Segoe UI",Arial,sans-serif; }
+@media(max-width:700px) { .hobbies-page .hobby-image-placeholder { min-height:240px; } }
