@@ -298,3 +298,16 @@ body:not(.bruiloft-page) .card-link:focus-visible { outline-offset: 6px; }
 @media(prefers-reduced-motion:reduce) {
   body:not(.bruiloft-page) .section-card { transition: none; }
 }
+
+.home-page .home-eyebrow { margin:0 0 10px; text-align:center; text-transform:uppercase; letter-spacing:.24em; font-size:.78rem; font-weight:800; color:#745b42; }
+.home-page .hero { margin-bottom:65px; }
+.home-page .hero-title { margin-top:0; }
+.home-page .home-discover { padding:12px 0 55px; }
+.home-page .home-discover h2 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(2.1rem,4vw,3rem); text-align:center; text-transform:uppercase; letter-spacing:.02em; margin:0 auto 14px; border:0; }
+.home-page .home-discover h2::after { content:""; display:block; width:90px; height:3px; margin:16px auto 0; background:#2e3031; }
+.home-page .home-discover-intro { max-width:680px; margin:0 auto 35px; text-align:center; line-height:1.8; }
+.home-page .card-cta { display:block; margin-top:12px; color:#785d43; font-size:.78rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase; }
+.home-page .card-link:hover .card-cta { color:#2e3031; }
+.home-page .section-card { min-height:215px; height:auto; }
+.home-page .card-content { justify-content:center; }
+@media(max-width:480px) { .home-page .section-card { min-height:190px; } .home-page .card-cta { font-size:.7rem; } }
