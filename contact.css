@@ -1,0 +1,67 @@
+/* Contactpagina in dezelfde warme ticketstijl als de rest van de website. */
+.contact-page {
+  --contact-paper:#fffdf9;
+  --contact-kraft:#d0b99f;
+  --contact-dark:#2e3031;
+  --contact-border:#ded0bf;
+}
+.contact-page .contact-main {
+  width:min(calc(100% - 36px),1000px);
+  max-width:none;
+  margin:55px auto 70px;
+  padding:0;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+}
+.contact-page .contact-panel {
+  background:linear-gradient(145deg,#eadbc9,#f8f5ef 70%);
+  border-top:7px solid var(--contact-dark);
+  border-bottom:7px solid var(--contact-dark);
+  border-radius:12px;
+  padding:clamp(28px,6vw,64px);
+  text-align:center;
+  box-shadow:0 12px 32px #30282017;
+}
+.contact-page .contact-kicker,
+.contact-page .contact-label {
+  margin:0 0 10px;
+  color:#745b42;
+  text-transform:uppercase;
+  letter-spacing:.2em;
+  font-size:.77rem;
+  font-weight:800;
+}
+.contact-page .contact-panel h2 {
+  margin:0 0 18px;
+  border:0;
+  padding:0;
+  font:900 clamp(2.6rem,7vw,4.6rem)/1.15 Georgia,"Times New Roman",serif;
+  text-transform:uppercase;
+  color:var(--contact-dark);
+}
+.contact-page .contact-intro { max-width:570px; margin:0 auto 38px; font-size:1.07rem; line-height:1.8; }
+.contact-page .contact-options { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; text-align:left; }
+.contact-page .contact-option {
+  min-width:0;
+  background:var(--contact-paper);
+  border:1px solid var(--contact-border);
+  border-top:5px solid var(--contact-dark);
+  border-radius:7px;
+  padding:clamp(22px,3vw,32px);
+  box-shadow:0 6px 18px #30282010;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+.contact-page .contact-option h3 { margin:0 0 12px; color:var(--contact-dark); font:700 1.35rem Georgia,"Times New Roman",serif; }
+.contact-page .contact-detail { color:var(--contact-dark); font-size:clamp(.95rem,2vw,1.13rem); overflow-wrap:anywhere; margin-bottom:25px; }
+.contact-page .contact-button { margin-top:auto; padding:11px 20px; background:var(--contact-dark); color:#fffdf9; text-decoration:none; border-radius:4px; font-weight:700; transition:background .2s,transform .2s; }
+.contact-page .contact-button:hover { background:#72583f; transform:translateY(-2px); }
+@media(max-width:650px) {
+  .contact-page .contact-main { margin:28px auto 45px; }
+  .contact-page .contact-options { grid-template-columns:1fr; }
+  .contact-page .contact-intro { margin-bottom:28px; }
+}
+@media(prefers-reduced-motion:reduce) { .contact-page .contact-button { transition:none; } }
