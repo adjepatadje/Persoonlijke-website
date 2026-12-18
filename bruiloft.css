@@ -62,13 +62,22 @@ html { scroll-behavior:smooth; scroll-padding-top:26px; }
   border-radius:12px;
   padding:25px;
 }
+/* Foto van Laura en Ad */
 .bruiloft-page .wedding-hero-image {
+  display:block;
   width:min(100%,680px);
   aspect-ratio:16/9;
   min-height:200px;
   object-fit:cover;
   margin:0 auto 28px;
-  border-radius:12px;
+  border-radius:16px;
+  border:6px solid var(--w-white);
+  box-shadow:0 10px 30px rgba(46,48,49,.15);
+}
+/* Laat de tijdelijke fotoplaceholder zijn stippellijn behouden. */
+.bruiloft-page .wedding-photo-placeholder.wedding-hero-image {
+  border:2px dashed #bda88f;
+  box-shadow:none;
 }
 .bruiloft-page .wedding-intro { max-width:650px; margin:0 auto 25px; line-height:1.85; font-size:1.05rem; }
 .bruiloft-page .wedding-facts { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; }
@@ -148,7 +157,25 @@ html { scroll-behavior:smooth; scroll-padding-top:26px; }
 .bruiloft-page .wedding-call:hover { background:#665442; }
 .bruiloft-page .wedding-back { display:inline-block; margin-top:30px; text-decoration:none; color:#705944; font-weight:700; }
 .bruiloft-page .wedding-back:hover { text-decoration:underline; }
-.bruiloft-page .wedding-map { width:100%; min-height:290px; object-fit:contain; }
+
+/* Plattegrond: kleiner, gecentreerd en rustig omlijst */
+.bruiloft-page img.wedding-map {
+  display:block;
+  width:100%;
+  max-width:750px;
+  height:auto;
+  margin:30px auto;
+  border:6px solid var(--w-white);
+  border-radius:16px;
+  box-shadow:0 10px 30px rgba(46,48,49,.15);
+}
+/* Eventuele tijdelijke placeholder blijft herkenbaar. */
+.bruiloft-page .wedding-photo-placeholder.wedding-map {
+  width:100%;
+  max-width:750px;
+  min-height:290px;
+  margin:30px auto;
+}
 .bruiloft-page .wedding-footer { background:var(--w-charcoal); color:#f6eadd; text-align:center; padding:35px 18px; letter-spacing:.08em; }
 .bruiloft-page a:focus-visible,
 .bruiloft-page summary:focus-visible { outline:3px solid #a17a4b; outline-offset:4px; }
@@ -162,5 +189,6 @@ html { scroll-behavior:smooth; scroll-padding-top:26px; }
   .bruiloft-page .wedding-info-grid { grid-template-columns:1fr; }
   .bruiloft-page .wedding-card { padding:22px; }
   .bruiloft-page .wedding-toc a { font-size:.75rem; }
+  .bruiloft-page img.wedding-map { max-width:100%; margin:20px auto; border-width:3px; border-radius:10px; }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .bruiloft-page .wedding-toc a { transition:none; } }
