@@ -25,14 +25,18 @@ html { scroll-behavior:smooth; scroll-padding-top:26px; }
   text-align:center;
   position:relative;
 }
-.bruiloft-page .wedding-hero .wedding-container {
-  max-width:850px;
-  background:var(--w-paper);
-  border-radius:18px;
-  padding:48px clamp(22px,6vw,68px);
-  box-shadow:0 12px 35px #2223;
-  border-top:7px solid var(--w-charcoal);
-  border-bottom:7px solid var(--w-charcoal);
+.bruiloft-page .wedding-hero-image {
+  display: block;
+  width: 100%;
+  max-width: 750px;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+
+  margin: 0 auto 28px;
+  border-radius: 16px;
+  border: 6px solid var(--w-white);
+  box-shadow: 0 10px 30px rgba(46,48,49,.15);
 }
 .bruiloft-page .wedding-eyebrow,
 .bruiloft-page .wedding-section-label {
