@@ -65,6 +65,18 @@ html { scroll-behavior: smooth; scroll-padding-top: 26px; }
   border-radius: 16px;
   box-shadow: 0 10px 30px rgba(46, 48, 49, .15);
 }
+/* Placeholder op de plek van de voorpaginafoto. */
+.bruiloft-page .wedding-photo-placeholder {
+  display: grid;
+  place-items: center;
+  padding: 25px;
+  background: #eee4d7;
+  color: #68594b;
+  text-align: center;
+  border: 2px dashed #bda88f;
+  box-shadow: none;
+}
+
 .bruiloft-page .wedding-intro { max-width: 650px; margin: 0 auto 25px; line-height: 1.85; font-size: 1.05rem; }
 .bruiloft-page .wedding-facts { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .bruiloft-page .wedding-facts span {
