@@ -1,201 +1,257 @@
-/* Bruiloft Laura & Ad: ticketstijl. Alleen van toepassing op body.bruiloft-page. */
-.bruiloft-page {
-  --w-paper:#f8f5ef;
-  --w-kraft:#d0b99f;
-  --w-kraft-light:#e8dac9;
-  --w-charcoal:#2e3031;
-  --w-ink:#303030;
-  --w-line:#c7b198;
-  --w-white:#fffdf9;
-  background:var(--w-paper);
-  color:var(--w-ink);
-}
-.bruiloft-page * { box-sizing:border-box; }
-html { scroll-behavior:smooth; scroll-padding-top:26px; }
-.bruiloft-page .wedding-container { width:min(100% - 36px,1040px); margin-inline:auto; }
-/* De bestaande websiteheader blijft van style.css afhankelijk. */
-.bruiloft-page .site-header { text-align:center; }
-.bruiloft-page .site-header-inner { width:min(100% - 36px,1100px); margin-inline:auto; }
-.bruiloft-page .site-header nav { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; }
+/* Bruiloft Laura & Ad: ticketstijl. Algemene websiteopmaak staat in style.css. */
 
-/* Ticketachtige welkomstsectie */
+/* Basis en kleuren */
+.bruiloft-page {
+  --w-paper: #f8f5ef;
+  --w-kraft: #d0b99f;
+  --w-charcoal: #2e3031;
+  --w-ink: #303030;
+  --w-line: #c7b198;
+  --w-white: #fffdf9;
+  background: var(--w-paper);
+  color: var(--w-ink);
+}
+.bruiloft-page * { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 26px; }
+.bruiloft-page .wedding-container { width: min(100% - 36px, 1040px); margin-inline: auto; }
+
+/* Websiteheader: overige opmaak komt uit style.css */
+.bruiloft-page .site-header { text-align: center; }
+.bruiloft-page .site-header-inner { width: min(100% - 36px, 1100px); margin-inline: auto; }
+.bruiloft-page .site-header nav { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+
+/* Welkomstsectie */
 .bruiloft-page .wedding-hero {
-  background:linear-gradient(115deg,#dbc8b1 0%,#c9b095 72%,#2e3031 72%,#2e3031 100%);
-  padding:65px 0 70px;
-  text-align:center;
-  position:relative;
+  position: relative;
+  padding: 65px 0 70px;
+  text-align: center;
+  background: linear-gradient(115deg, #dbc8b1 0%, #c9b095 72%, #2e3031 72%, #2e3031 100%);
 }
 .bruiloft-page .wedding-hero .wedding-container {
-  max-width:850px;
-  background:var(--w-paper);
-  border-radius:18px;
-  padding:48px clamp(22px,6vw,68px);
-  box-shadow:0 12px 35px #2223;
-  border-top:7px solid var(--w-charcoal);
-  border-bottom:7px solid var(--w-charcoal);
+  max-width: 850px;
+  padding: 48px clamp(22px, 6vw, 68px);
+  background: var(--w-paper);
+  border-radius: 18px;
+  border-top: 7px solid var(--w-charcoal);
+  border-bottom: 7px solid var(--w-charcoal);
+  box-shadow: 0 12px 35px #2223;
 }
 .bruiloft-page .wedding-eyebrow,
 .bruiloft-page .wedding-section-label {
-  font-size:.78rem;
-  text-transform:uppercase;
-  letter-spacing:.24em;
-  font-weight:800;
-  color:#a1856c;
+  color: #a1856c;
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .24em;
+  text-transform: uppercase;
 }
 .bruiloft-page .wedding-hero h2 {
-  font-family:Georgia,'Times New Roman',serif;
-  font-weight:900;
-  text-transform:uppercase;
-  font-size:clamp(2.7rem,7vw,5rem);
-  line-height:1.1;
-  letter-spacing:.025em;
-  color:var(--w-charcoal);
-  margin:10px 0 28px;
+  margin: 10px 0 28px;
+  color: var(--w-charcoal);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2.7rem, 7vw, 5rem);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: .025em;
+  text-transform: uppercase;
 }
-.bruiloft-page .wedding-photo-placeholder {
-  display:grid;
-  place-items:center;
-  border:2px dashed #bda88f;
-  background:#eee4d7;
-  color:#68594b;
-  text-align:center;
-  border-radius:12px;
-  padding:25px;
-}
-/* Foto van Laura en Ad */
 .bruiloft-page .wedding-hero-image {
-  display:block;
-  width:min(100%,450px);
-  aspect-ratio:4/3;
-  min-height:200px;
-  object-fit:cover;
-  margin:0 auto 28px;
-  border-radius:16px;
-  border:6px solid var(--w-white);
-  box-shadow:0 10px 30px rgba(46,48,49,.15);
+  display: block;
+  width: min(100%, 450px);
+  min-height: 200px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin: 0 auto 28px;
+  border: 6px solid var(--w-white);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(46, 48, 49, .15);
 }
-/* Laat de tijdelijke fotoplaceholder zijn stippellijn behouden. */
-.bruiloft-page .wedding-photo-placeholder.wedding-hero-image {
-  border:2px dashed #bda88f;
-  box-shadow:none;
-}
-.bruiloft-page .wedding-intro { max-width:650px; margin:0 auto 25px; line-height:1.85; font-size:1.05rem; }
-.bruiloft-page .wedding-facts { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; }
+.bruiloft-page .wedding-intro { max-width: 650px; margin: 0 auto 25px; line-height: 1.85; font-size: 1.05rem; }
+.bruiloft-page .wedding-facts { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .bruiloft-page .wedding-facts span {
-  background:var(--w-charcoal);
-  color:white;
-  padding:10px 19px;
-  text-transform:uppercase;
-  letter-spacing:.1em;
-  font-size:.83rem;
-  font-weight:700;
+  padding: 10px 19px;
+  background: var(--w-charcoal);
+  color: white;
+  font-size: .83rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
 }
-/* Aftelklok: nadrukkelijk, maar zonder extra kaart of kader */
-.bruiloft-page .wedding-countdown { margin:36px auto 0; padding-top:18px; border-top:1px solid var(--w-line); color:var(--w-charcoal); }
-.bruiloft-page .countdown-heading { margin:0 0 10px; font-size:.78rem; font-weight:800; letter-spacing:.19em; text-transform:uppercase; color:#80664e; }
-.bruiloft-page .countdown-units { display:flex; align-items:flex-start; justify-content:center; gap:clamp(5px,1.7vw,18px); font-variant-numeric:tabular-nums; }
-.bruiloft-page .countdown-unit { display:flex; flex-direction:column; align-items:center; min-width:clamp(54px,12vw,98px); }
-.bruiloft-page .countdown-unit strong { font-family:Georgia,'Times New Roman',serif; font-size:clamp(2.5rem,6.4vw,4.2rem); line-height:1.1; font-weight:900; letter-spacing:-.035em; }
-.bruiloft-page .countdown-unit small { margin-top:7px; font-size:clamp(.62rem,1.7vw,.77rem); font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#80664e; }
-.bruiloft-page .countdown-divider { font-family:Georgia,serif; font-size:clamp(1.8rem,4.5vw,3rem); line-height:1.1; color:#a88c70; }
 
-/* Inhoudsopgave als ticketlabels */
-.bruiloft-page .wedding-toc { background:var(--w-charcoal); padding:22px 0; }
-.bruiloft-page .wedding-toc-links { display:flex; justify-content:center; flex-wrap:wrap; gap:10px; }
-.bruiloft-page .wedding-toc a {
-  display:inline-block;
-  background:transparent;
-  border:1px solid #d2bea8;
-  color:#f9f2e8;
-  text-decoration:none;
-  padding:9px 15px;
-  font-size:.82rem;
-  text-transform:uppercase;
-  letter-spacing:.075em;
-  font-weight:700;
-  transition:background .2s,color .2s;
+/* Aftelklok */
+.bruiloft-page .wedding-countdown {
+  margin: 36px auto 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--w-line);
+  color: var(--w-charcoal);
 }
-.bruiloft-page .wedding-toc a:hover { background:#d4bea5; color:#292b2c; }
+.bruiloft-page .countdown-heading {
+  margin: 0 0 10px;
+  color: #80664e;
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+.bruiloft-page .countdown-units {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: clamp(5px, 1.7vw, 18px);
+  font-variant-numeric: tabular-nums;
+}
+.bruiloft-page .countdown-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: clamp(54px, 12vw, 98px);
+}
+.bruiloft-page .countdown-unit strong {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2.5rem, 6.4vw, 4.2rem);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -.035em;
+}
+.bruiloft-page .countdown-unit small {
+  margin-top: 7px;
+  color: #80664e;
+  font-size: clamp(.62rem, 1.7vw, .77rem);
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.bruiloft-page .countdown-divider {
+  color: #a88c70;
+  font-family: Georgia, serif;
+  font-size: clamp(1.8rem, 4.5vw, 3rem);
+  line-height: 1.1;
+}
+
+/* Inhoudsopgave */
+.bruiloft-page .wedding-toc { padding: 22px 0; background: var(--w-charcoal); }
+.bruiloft-page .wedding-toc-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.bruiloft-page .wedding-toc a {
+  display: inline-block;
+  padding: 9px 15px;
+  border: 1px solid #d2bea8;
+  background: transparent;
+  color: #f9f2e8;
+  font-size: .82rem;
+  font-weight: 700;
+  letter-spacing: .075em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background .2s, color .2s;
+}
+.bruiloft-page .wedding-toc a:hover { background: #d4bea5; color: #292b2c; }
 
 /* Hoofdstukken en kaarten */
-.bruiloft-page .wedding-section { padding:75px 0; border-bottom:1px solid var(--w-line); }
+.bruiloft-page .wedding-section { padding: 75px 0; border-bottom: 1px solid var(--w-line); }
 .bruiloft-page .wedding-section h2 {
-  font-family:Georgia,'Times New Roman',serif;
-  text-transform:uppercase;
-  font-weight:900;
-  letter-spacing:.015em;
-  font-size:clamp(1.9rem,4vw,2.65rem);
-  color:var(--w-charcoal);
-  margin:0 0 30px;
+  margin: 0 0 30px;
+  color: var(--w-charcoal);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.9rem, 4vw, 2.65rem);
+  font-weight: 900;
+  letter-spacing: .015em;
+  text-transform: uppercase;
 }
-.bruiloft-page .wedding-section h3 { font-family:Georgia,'Times New Roman',serif; font-size:1.18rem; margin:0 0 14px; color:var(--w-charcoal); }
-.bruiloft-page .wedding-section p { line-height:1.8; }
+.bruiloft-page .wedding-section h3 {
+  margin: 0 0 14px;
+  color: var(--w-charcoal);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.18rem;
+}
+.bruiloft-page .wedding-section p { line-height: 1.8; }
 .bruiloft-page .wedding-profile-grid,
-.bruiloft-page .wedding-contact-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; }
-.bruiloft-page .wedding-info-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.bruiloft-page .wedding-contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.bruiloft-page .wedding-info-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .bruiloft-page .wedding-card {
-  background:var(--w-white);
-  border:1px solid #d9cbb9;
-  border-top:5px solid var(--w-charcoal);
-  padding:26px;
-  border-radius:7px;
-  box-shadow:0 5px 16px #382d2110;
+  padding: 26px;
+  background: var(--w-white);
+  border: 1px solid #d9cbb9;
+  border-top: 5px solid var(--w-charcoal);
+  border-radius: 7px;
+  box-shadow: 0 5px 16px #382d2110;
 }
-.bruiloft-page .wedding-profile { background:#e9dac8; }
-.bruiloft-page .wedding-profile ul { margin:0; padding-left:21px; line-height:1.95; }
-.bruiloft-page .wedding-story { max-width:790px; margin:45px auto 0; }
-.bruiloft-page .wedding-story h3 { font-size:1.65rem; }
-.bruiloft-page .wedding-info-grid p { margin:0; }
+.bruiloft-page .wedding-profile { background: #e9dac8; }
+.bruiloft-page .wedding-profile ul { margin: 0; padding-left: 21px; line-height: 1.95; }
+.bruiloft-page .wedding-story { max-width: 790px; margin: 45px auto 0; }
+.bruiloft-page .wedding-story h3 { font-size: 1.65rem; }
+.bruiloft-page .wedding-info-grid p { margin: 0; }
 
 /* Veelgestelde vragen */
-.bruiloft-page .wedding-faq { max-width:840px; }
-.bruiloft-page .wedding-faq details { background:var(--w-white); border:1px solid #d9cbb9; border-left:5px solid var(--w-kraft); padding:17px 21px; margin-bottom:12px; border-radius:5px; }
-.bruiloft-page .wedding-faq summary { cursor:pointer; font-weight:750; }
-.bruiloft-page .wedding-faq details p { margin-bottom:0; }
-.bruiloft-page .wedding-call {
-  display:inline-block;
-  background:var(--w-charcoal);
-  color:white;
-  padding:11px 18px;
-  text-decoration:none;
-  font-weight:700;
-  border-radius:4px;
+.bruiloft-page .wedding-faq { max-width: 840px; }
+.bruiloft-page .wedding-faq details {
+  margin-bottom: 12px;
+  padding: 17px 21px;
+  background: var(--w-white);
+  border: 1px solid #d9cbb9;
+  border-left: 5px solid var(--w-kraft);
+  border-radius: 5px;
 }
-.bruiloft-page .wedding-call:hover { background:#665442; }
-.bruiloft-page .wedding-back { display:inline-block; margin-top:30px; text-decoration:none; color:#705944; font-weight:700; }
-.bruiloft-page .wedding-back:hover { text-decoration:underline; }
+.bruiloft-page .wedding-faq summary { cursor: pointer; font-weight: 750; }
+.bruiloft-page .wedding-faq details p { margin-bottom: 0; }
 
-/* Plattegrond: kleiner, gecentreerd en rustig omlijst */
+/* Contact en teruglinks */
+.bruiloft-page .wedding-call {
+  display: inline-block;
+  padding: 11px 18px;
+  background: var(--w-charcoal);
+  color: white;
+  border-radius: 4px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.bruiloft-page .wedding-call:hover { background: #665442; }
+.bruiloft-page .wedding-back {
+  display: inline-block;
+  margin-top: 30px;
+  color: #705944;
+  font-weight: 700;
+  text-decoration: none;
+}
+.bruiloft-page .wedding-back:hover { text-decoration: underline; }
+
+/* Plattegrond */
 .bruiloft-page img.wedding-map {
-  display:block;
-  width:100%;
-  max-width:750px;
-  height:auto;
-  margin:30px auto;
-  border:6px solid var(--w-white);
-  border-radius:16px;
-  box-shadow:0 10px 30px rgba(46,48,49,.15);
+  display: block;
+  width: 100%;
+  max-width: 750px;
+  height: auto;
+  margin: 30px auto;
+  border: 6px solid var(--w-white);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(46, 48, 49, .15);
 }
-/* Eventuele tijdelijke placeholder blijft herkenbaar. */
-.bruiloft-page .wedding-photo-placeholder.wedding-map {
-  width:100%;
-  max-width:750px;
-  min-height:290px;
-  margin:30px auto;
+
+/* Footer en toetsenbordnavigatie */
+.bruiloft-page .wedding-footer {
+  padding: 35px 18px;
+  background: var(--w-charcoal);
+  color: #f6eadd;
+  text-align: center;
+  letter-spacing: .08em;
 }
-.bruiloft-page .wedding-footer { background:var(--w-charcoal); color:#f6eadd; text-align:center; padding:35px 18px; letter-spacing:.08em; }
 .bruiloft-page a:focus-visible,
-.bruiloft-page summary:focus-visible { outline:3px solid #a17a4b; outline-offset:4px; }
-@media(max-width:800px) { .bruiloft-page .wedding-info-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
-@media(max-width:600px) {
-  .bruiloft-page .wedding-hero { padding:30px 0; background:#d2bca3; }
-  .bruiloft-page .wedding-hero .wedding-container { padding:32px 18px; }
-  .bruiloft-page .wedding-section { padding:48px 0; }
+.bruiloft-page summary:focus-visible { outline: 3px solid #a17a4b; outline-offset: 4px; }
+
+/* Mobiele schermen */
+@media (max-width: 800px) {
+  .bruiloft-page .wedding-info-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .bruiloft-page .wedding-hero { padding: 30px 0; background: #d2bca3; }
+  .bruiloft-page .wedding-hero .wedding-container { padding: 32px 18px; }
+  .bruiloft-page .wedding-section { padding: 48px 0; }
   .bruiloft-page .wedding-profile-grid,
   .bruiloft-page .wedding-contact-grid,
-  .bruiloft-page .wedding-info-grid { grid-template-columns:1fr; }
-  .bruiloft-page .wedding-card { padding:22px; }
-  .bruiloft-page .wedding-toc a { font-size:.75rem; }
-  .bruiloft-page img.wedding-map { max-width:100%; margin:20px auto; border-width:3px; border-radius:10px; }
+  .bruiloft-page .wedding-info-grid { grid-template-columns: 1fr; }
+  .bruiloft-page .wedding-card { padding: 22px; }
+  .bruiloft-page .wedding-toc a { font-size: .75rem; }
+  .bruiloft-page img.wedding-map { max-width: 100%; margin: 20px auto; border-width: 3px; border-radius: 10px; }
 }
-@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .bruiloft-page .wedding-toc a { transition:none; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .bruiloft-page .wedding-toc a { transition: none; }
+}
