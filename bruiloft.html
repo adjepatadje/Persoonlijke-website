@@ -10,17 +10,17 @@
   <link rel="stylesheet" href="bruiloft.css">
 </head>
 <body class="bruiloft-page">
-  <header class="site-header">
-    <div class="site-header-inner">
-      <h1>Bruiloft Laura en Ad</h1>
-      <nav aria-label="Hoofdnavigatie">
-        <a href="index.html">Home</a>
-        <a href="carriere.html">Carrière</a>
-        <a href="hobbys.html">Hobby's</a>
-        <a href="bruiloft.html" aria-current="page">Bruiloft</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </div>
+<header class="site-header">
+  <h1>Bruiloft Laura en Ad</h1>
+</header>
+
+<nav class="site-nav" aria-label="Hoofdnavigatie">
+  <a href="index.html">Home</a>
+  <a href="carriere.html">Carrière</a>
+  <a href="hobbys.html">Hobby's</a>
+  <a href="bruiloft.html">Bruiloft</a>
+  <a href="contact.html">Contact</a>
+</nav>    </div>
   </header>
 
   <!-- Welkom en aftelklok -->
@@ -211,5 +211,14 @@
     const countdownInterval = setInterval(updateCountdown, 1000);
     updateCountdown();
   </script>
+<button
+  class="back-to-top"
+  type="button"
+  hidden
+  aria-label="Terug naar boven"
+>
+  ↑ Naar boven
+</button>
+<script src="site-navigation.js" defer></script>
 </body>
 </html>
