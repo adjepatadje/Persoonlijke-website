@@ -20,8 +20,7 @@
 .hobbies-page .hobby-visual figcaption { text-align:right; padding:7px 6px 1px; color:#776657; font-size:.8rem; letter-spacing:.05em; }
 @media(max-width:700px) { .hobbies-page .hobbies-intro { padding:50px 15px; } .hobbies-page .hobby-item { grid-template-columns:1fr; gap:22px; padding:38px 0; } .hobbies-page .hobby-item:nth-child(even) .hobby-visual { order:initial; } .hobbies-page .hobby-visual img { height:240px; } }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
-
-/* Tijdelijke fotovakken; vervang later de div door een img. */
+/* Placeholder blijft alleen bij tafeltennis staan. */
 .hobbies-page .hobby-image-placeholder { min-height:290px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; padding:24px; border:2px dashed #bda88f; border-radius:5px; background:#e9ddce; color:#5e5042; text-align:center; font-family:Georgia,serif; font-size:1.25rem; font-weight:700; }
 .hobbies-page .hobby-image-placeholder small { font:400 .85rem "Segoe UI",Arial,sans-serif; }
 @media(max-width:700px) { .hobbies-page .hobby-image-placeholder { min-height:240px; } }
