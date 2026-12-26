@@ -190,12 +190,12 @@ html { scroll-behavior: smooth; scroll-padding-top: 26px; }
 /* Foto's bij Ons verhaal */
 .bruiloft-page .wedding-profile-image {
   display: block;
-  width: 100%;
-  height: 250px;
+  width: 75%;
+  height: 220px;
   object-fit: cover;
   object-position: center;
 
-  margin-bottom: 24px;
+  margin: 0 auto 28px;
   border-radius: 10px;
   border: 4px solid var(--w-white);
 
@@ -278,7 +278,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 26px; }
   .bruiloft-page .wedding-card { padding: 22px; }
   .bruiloft-page .wedding-toc a { font-size: .75rem; }
   .bruiloft-page img.wedding-map { max-width: 100%; margin: 20px auto; border-width: 3px; border-radius: 10px; }
-  .bruiloft-page .wedding-profile-image { height: 220px; }
+  .bruiloft-page .wedding-profile-image { width: 90%; height: 220px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
